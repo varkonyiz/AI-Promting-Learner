@@ -2,6 +2,7 @@ import { Injectable, computed, effect, signal } from '@angular/core';
 import { Badge, PracticeRecord, ProgressState } from './models';
 import { TECHNIQUES } from './techniques.data';
 
+// Predates the rename to AI-Promting-Learner; changing it would discard users' saved progress.
 const STORAGE_KEY = 'promptcraft.progress.v1';
 
 export const SHARP_SHOOTER_SCORE = 80;

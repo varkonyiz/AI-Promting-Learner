@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "prompt-craft": {
+    "ai-promting-learner": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -89,10 +89,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "prompt-craft:build:production"
+              "buildTarget": "ai-promting-learner:build:production"
             },
             "development": {
-              "buildTarget": "prompt-craft:build:development"
+              "buildTarget": "ai-promting-learner:build:development"
             }
           },
           "defaultConfiguration": "development"
