@@ -1,4 +1,4 @@
-# ✨ PromptCraft — AI Prompting Learner
+# ✨ AI-Promting-Learner
 
 An educational web app that helps you improve your AI prompting skills through **learning by
 experience**: short theory lessons, interactive try-outs, and a practice field that scores your
@@ -38,7 +38,7 @@ Requires Node.js 22.12+ (or 20.19+/24+).
 ```bash
 npm ci                # install dependencies
 npm start             # dev server at http://localhost:4200
-npm run build         # production build into dist/prompt-craft/browser
+npm run build         # production build into dist/ai-promting-learner/browser
 npm run build:pages   # deployable GitHub Pages build (base href + 404.html SPA fallback)
 ```
 

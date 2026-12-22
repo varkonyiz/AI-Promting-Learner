@@ -10,23 +10,23 @@ export const routes: Routes = [
   {
     path: '',
     loadComponent: () => import('./pages/home/home').then((m) => m.HomePage),
-    title: 'PromptCraft — Learn the craft of AI prompting',
+    title: 'AI-Promting-Learner — Learn the craft of AI prompting',
   },
   {
     path: 'learn',
     loadComponent: () => import('./pages/learn/learn').then((m) => m.LearnPage),
-    title: 'Learn techniques — PromptCraft',
+    title: 'Learn techniques — AI-Promting-Learner',
   },
   {
     path: 'learn/:id',
     canActivate: [techniqueExists],
     loadComponent: () => import('./pages/technique/technique').then((m) => m.TechniquePage),
-    title: 'Technique — PromptCraft',
+    title: 'Technique — AI-Promting-Learner',
   },
   {
     path: 'practice',
     loadComponent: () => import('./pages/practice/practice').then((m) => m.PracticePage),
-    title: 'Practice field — PromptCraft',
+    title: 'Practice field — AI-Promting-Learner',
   },
   { path: '**', redirectTo: '' },
 ];
